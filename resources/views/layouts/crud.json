@@ -1,0 +1,26 @@
+[
+    {
+        "route": "customer",
+        "name": "customer",
+        "icon": "fa-bolt",
+        "role": [
+            "admin"
+        ]
+    },
+    {
+        "route": "invoice_item",
+        "name": "invoice_item",
+        "icon": "fa-bolt",
+        "role": [
+            "admin"
+        ]
+    },
+    {
+        "route": "invoice",
+        "name": "invoice",
+        "icon": "fa-bolt",
+        "role": [
+            "admin"
+        ]
+    }
+]
